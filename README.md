@@ -12,4 +12,4 @@ Tarayıcıda çalışan birinci şahıs sonsuz koşu oyunu.
 
 Oyun tek dosyadır (`index.html`), kurulum gerekmez.
 
-Kullanılanlar: [Three.js](https://threejs.org) (MIT, © three.js authors) · Michroma yazı tipi (SIL OFL, `Michroma-OFL.txt`).
+Kullanılanlar: [Three.js](https://threejs.org) (MIT, `three-LICENSE.txt`) · Michroma yazı tipi (SIL OFL, `Michroma-OFL.txt`).
