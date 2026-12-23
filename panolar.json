@@ -1,0 +1,4 @@
+{
+  "aciklama": "Sponsor panoları. tur: yatay (1240x800), dikey (536x800), serit (2016x336). Örnek kayıt: {\"tur\":\"yatay\",\"resim\":\"panolar/marka.jpg\",\"baslangic\":\"2027-01-01\",\"bitis\":\"2027-01-31\"}",
+  "panolar": []
+}
